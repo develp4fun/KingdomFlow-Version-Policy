@@ -3,33 +3,33 @@
   "policy": {
     "allowedBuilds": [
       {
-        "buildId": "1.0.6-stable",
-        "channel": "stable",
-        "exeSha256": "ca73ba30306986c6f228cce3f3287845383a0111ac711001a9b3a347315bedcd",
-        "version": "1.0.6"
-      },
-      {
         "buildId": "1.0.7-stable",
         "channel": "stable",
         "exeSha256": "fbb7acf6c6bbcb2edabee9b95ef389728bb86a8c5be84285177fb3945780f6d8",
         "version": "1.0.7"
+      },
+      {
+        "buildId": "1.0.8-stable",
+        "channel": "stable",
+        "exeSha256": "a798a14feb321b20eb22a258fe0986105c74cc93d15ae373f041d4a66fb8f5e5",
+        "version": "1.0.8"
       }
     ],
-    "expiresAt": 1799326993,
-    "issuedAt": 1796648593,
+    "expiresAt": 1800707666,
+    "issuedAt": 1798029266,
     "latestVersions": {
+      "beta": null,
+      "stable": "1.0.8"
+    },
+    "message": "KingdomFlow 1.0.8 is required. Open Updates to install the supported release.",
+    "minimumSupportedVersions": {
       "beta": null,
       "stable": "1.0.7"
     },
-    "message": "KingdomFlow 1.0.7 is required. Open Updates to install the supported release.",
-    "minimumSupportedVersions": {
-      "beta": null,
-      "stable": "1.0.6"
-    },
     "offlineGraceSeconds": 604800,
     "product": "KingdomFlow",
-    "revision": 7,
+    "revision": 8,
     "schema": 1
   },
-  "signature": "YUMeJnupeTHOyEDRDjDpo7OjFXeTv2zg+1Tslhc9ybr5VxETA5pETuULjiopaBKSvQm2aIgs/M02Jos7XhDQDg=="
+  "signature": "nGFRvBG3iio/eL8nxgXUWzNDsNXp0ONMrj5L5J07oUpKuxQMOWpMjoXd8ksT1dUC5RP7v4dQIpQubQmA4A2YDQ=="
 }
