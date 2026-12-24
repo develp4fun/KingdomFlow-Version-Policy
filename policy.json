@@ -11,12 +11,12 @@
       {
         "buildId": "1.0.8-stable",
         "channel": "stable",
-        "exeSha256": "a798a14feb321b20eb22a258fe0986105c74cc93d15ae373f041d4a66fb8f5e5",
+        "exeSha256": "d629303fe51051bf37ffa667e505eb533901c5ba4c7698f12ae5833a74d57d50",
         "version": "1.0.8"
       }
     ],
-    "expiresAt": 1800707666,
-    "issuedAt": 1798029266,
+    "expiresAt": 1800797003,
+    "issuedAt": 1798118603,
     "latestVersions": {
       "beta": null,
       "stable": "1.0.8"
@@ -28,8 +28,8 @@
     },
     "offlineGraceSeconds": 604800,
     "product": "KingdomFlow",
-    "revision": 8,
+    "revision": 9,
     "schema": 1
   },
-  "signature": "nGFRvBG3iio/eL8nxgXUWzNDsNXp0ONMrj5L5J07oUpKuxQMOWpMjoXd8ksT1dUC5RP7v4dQIpQubQmA4A2YDQ=="
+  "signature": "sbGsQFgrAkO/y9HenGFMDQw7gq/j75au1VlXSTETPN1x3YORfwsbZe4o6OtAoF9tGMRzqrBmzXvuMRCugEagAA=="
 }
